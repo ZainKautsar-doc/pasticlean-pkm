@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "name": "Admin PastiClean",
+    "email": "admin@pasticlean.com",
+    "password": "admin1234",
+    "role": "admin",
+    "points": 0
+  },
+  {
+    "id": 2,
+    "name": "Warga Demo",
+    "email": "warga@pasticlean.com",
+    "password": "warga1234",
+    "role": "warga",
+    "points": 0
+  }
+]

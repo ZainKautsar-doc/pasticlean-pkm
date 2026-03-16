@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-emerald-50 text-slate-800 antialiased;
+}
+
+.container-mobile {
+  @apply mx-auto w-full max-w-6xl px-4;
+}

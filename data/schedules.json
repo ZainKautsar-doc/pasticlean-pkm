@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "area": "Kelurahan Demo",
+    "pickup_day": "Monday",
+    "time": "08:00",
+    "status": "active"
+  }
+]
